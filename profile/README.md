@@ -1,4 +1,9 @@
-# GoRil
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/wordmark-dark.svg">
+    <img alt="GoRil" src="assets/wordmark-light.svg" width="400">
+  </picture>
+</p>
 
 **Dream beyond. Go real.**
 
