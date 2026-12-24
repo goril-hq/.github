@@ -21,7 +21,7 @@ We create with passion, engineer with purpose and never lose our sense of wonder
 
 ### [terroir](https://github.com/goril-hq/terroir)
 
-A policy and governance layer for AI coding agents, evolving toward a controlled software delivery operator.
+Today, terroir checks tool calls from Claude Code against local rules and records each decision. We’re exploring how it could also manage software delivery with human approval.
 
 ## What drives us
 
