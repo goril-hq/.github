@@ -19,9 +19,7 @@ We create with passion, engineer with purpose and never lose our sense of wonder
 
 ## What we build
 
-### [terroir](https://github.com/goril-hq/terroir)
-
-Today, terroir checks tool calls from Claude Code against local rules and records each decision. We’re exploring how it could also manage software delivery with human approval.
+We build tools that let developers set rules for AI coding assistants and review the decisions those tools make.
 
 ## What drives us
 
