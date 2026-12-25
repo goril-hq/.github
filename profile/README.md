@@ -13,7 +13,7 @@
 
 An idea that doesn't exist yet. A possibility waiting to be explored. A world waiting to be born.
 
-We believe technology is more than a tool. It is a bridge between what we imagine and what can become real.
+Technology is one way we bring ideas to life. Sometimes all it takes to explore an idea is a sketch, a conversation or a game played together.
 
 We create with passion, engineer with purpose and never lose our sense of wonder.
 
@@ -25,6 +25,6 @@ We build tools that let developers set rules for AI coding assistants and review
 
 **Passion · Wonder · Youthfulness**
 
-Imagination is the origin. Technology is the means. Reality is the destination.
+Imagination is the origin. Technology is a means. Reality is the destination.
 
 [goril.earth](https://goril.earth) · Copyright 2026 GoRil
