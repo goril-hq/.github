@@ -9,7 +9,7 @@
 
 # Every creation begins with a dream.
 
-**Bring imagination into our world through technology.**
+**Bring imagination into our world.**
 
 An idea that doesn't exist yet. A possibility waiting to be explored. A world waiting to be born.
 
