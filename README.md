@@ -2,7 +2,9 @@
 
 **Dream beyond. Go real.**
 
-Bring imagination into our world through technology.
+Bring imagination into our world.
+
+Imagination is the origin. Technology is a means. Reality is the destination.
 
 Read the [organization profile](profile/README.md) to discover what we build and what drives us.
 
